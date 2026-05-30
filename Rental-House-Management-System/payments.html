@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payments</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+  <img src="logo.png" class="logo" alt="Logo">
+
+  <a href="index.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+  <a href="apartments.html"><i class="fa-solid fa-building"></i> Apartments</a>
+  <a href="tenants.html"><i class="fa-solid fa-users"></i> Tenants</a>
+  <a href="payments.html" class="active"><i class="fa-solid fa-wallet"></i> Payments</a>
+</div>
+
+<div class="main-content">
+
+  <h1>Payment Management</h1>
+
+  <form id="paymentForm">
+    <input type="text" id="paymentTenant" placeholder="Tenant Name" required>
+    <input type="number" id="paymentAmount" placeholder="Amount" required>
+    <input type="month" id="paymentMonth" required>
+    <button type="submit">Add Payment</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Tenant</th>
+        <th>Amount</th>
+        <th>Month</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="paymentTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

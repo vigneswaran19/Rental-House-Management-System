@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apartments</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+  <img src="logo.png" class="logo" alt="Logo">
+
+  <a href="index.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+  <a href="apartments.html" class="active"><i class="fa-solid fa-building"></i> Apartments</a>
+  <a href="tenants.html"><i class="fa-solid fa-users"></i> Tenants</a>
+  <a href="payments.html"><i class="fa-solid fa-wallet"></i> Payments</a>
+</div>
+
+<div class="main-content">
+
+  <h1>Apartment Management</h1>
+
+  <input type="text" id="apartmentSearch" class="search-box" placeholder="Search apartments...">
+
+  <form id="apartmentForm">
+    <input type="text" id="apartmentName" placeholder="Apartment Name" required>
+    <input type="text" id="roomNumber" placeholder="Room Number" required>
+    <input type="number" id="rentAmount" placeholder="Rent Amount" required>
+
+    <select id="apartmentStatus">
+      <option value="Available">Available</option>
+      <option value="Occupied">Occupied</option>
+    </select>
+
+    <button type="submit">Add Apartment</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Room</th>
+        <th>Rent</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="apartmentTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

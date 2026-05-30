@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental House Management System</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <img src="logo.png" class="logo" alt="Logo">
+
+  <a href="index.html" class="active"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+  <a href="apartments.html"><i class="fa-solid fa-building"></i> Apartments</a>
+  <a href="tenants.html"><i class="fa-solid fa-users"></i> Tenants</a>
+  <a href="payments.html"><i class="fa-solid fa-wallet"></i> Payments</a>
+
+  <div class="auth-buttons">
+    <button class="login-btn">Login</button>
+    <button class="signup-btn">Sign Up</button>
+  </div>
+</div>
+
+<div class="main-content">
+
+  <div class="welcome-box">
+    <h1>Welcome Back, Admin 👋</h1>
+    <p>Manage your rental properties, tenants and payments easily.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <i class="fa-solid fa-building"></i>
+      <h3>Total Apartments</h3>
+      <p id="totalApartments">0</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-users"></i>
+      <h3>Total Tenants</h3>
+      <p id="totalTenants">0</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-wallet"></i>
+      <h3>Total Payments</h3>
+      <p id="totalPayments">0</p>
+    </div>
+  </div>
+
+  <div class="chart-box">
+    <h2>Monthly Rent Collection</h2>
+    <canvas id="paymentChart"></canvas>
+  </div>
+
+  <div class="recent-box">
+    <h2>Recent Payments</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tenant</th>
+          <th>Amount</th>
+          <th>Month</th>
+        </tr>
+      </thead>
+      <tbody id="recentPayments"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
